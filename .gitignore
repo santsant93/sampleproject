@@ -6,3 +6,12 @@ node_modules/
 __pycache__/
 *.pyc
 .env
+*.log
+*.pem
+*.key
+.terraform.lock.hcl
+kubeconfig
+.kube/config
+*.swp
+.vscode/
+.idea/
